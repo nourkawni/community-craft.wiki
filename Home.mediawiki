@@ -1,0 +1,27 @@
+Welcome to the CommuniCraft wiki!
+
+Architecture Overview:
+CommuniCraft follows a layered architecture approach, dividing the application into horizontal layers. Each layer has a specific responsibility and interacts with the layers above and below it. This design promotes modularity, separation of concerns, and simplifies testing, maintenance, and application growth.
+
+Folder Structure:
+
+**## config folder:**
+ This folder stores configuration files that define the environment for the application.
+
+**## controllers folder:**
+ This folder houses the logic for handling user interactions and manipulating data.
+
+## **middleware folder:**
+ This folder contains code that performs functions like authentication or logging, acting as an intermediary before requests reach the controllers.
+
+## **node_modules folder:**
+ This folder contains third-party libraries that the application relies on to function.
+
+**## routes folder:**
+ This folder contains the routing logic, which specifies how different URLs map to specific controller functions .
+
+**## JS app.js: **
+This is the main JavaScript file for the application. It includes references to other files and establishes the overall application structure.
+
+**## package-lock.json and package.json:**
+ These files manage dependencies between the application and third-party libraries [1].
