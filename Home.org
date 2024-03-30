@@ -5,7 +5,7 @@ CommuniCraft follows a layered architecture approach, dividing the application i
 
 Folder Structure:
 
- config folder:
+config folder:
  This folder stores configuration files that define the environment for the application.
 
 controllers folder:
