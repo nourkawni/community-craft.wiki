@@ -1,4 +1,4 @@
-# Main Features
+### Main Features:
 
 1. User Profile: Users create profiles showcasing their craft skills and interests, facilitating connections with others seeking collaborators.
 2. Project Library: User can view the projects collection and categorize them by skills, group size, level, type etc.
@@ -9,6 +9,7 @@
 7. Collaborative Planning: Integrated communication tools and project planning features allow teams to coordinate, share ideas, and assign tasks.
 
 
-# External Features
+###  Additional Features:
+
 
 External API: Enable seamless access to a wealth of information and inspiration by integrating ChatGPT's external API. Users can leverage this feature to generate new project ideas, find solutions to common craft challenges, and obtain step-by-step guidance. This could enhance user engagement by providing a responsive and interactive experience tailored to their crafting needs.
