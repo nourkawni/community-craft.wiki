@@ -1,5 +1,3 @@
-Welcome to the CommuniCraft wiki!
-
 Architecture Overview:
 CommuniCraft follows a layered architecture approach, dividing the application into horizontal layers. Each layer has a specific responsibility and interacts with the layers above and below it. This design promotes modularity, separation of concerns, and simplifies testing, maintenance, and application growth.
 
