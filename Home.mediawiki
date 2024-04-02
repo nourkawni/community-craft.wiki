@@ -26,4 +26,5 @@ This is the main JavaScript file for the application. It includes references to 
  package-lock.json and package.json:
  These files manage dependencies between the application and third-party libraries [1].
 
+[Project Folders Photo](https://github.com/nourkawni/CommuniCraft/assets/109153661/819fc907-1bce-4a8c-806f-ae627432842e)
 
